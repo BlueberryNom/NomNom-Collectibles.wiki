@@ -23,7 +23,9 @@ the Collectibles Shop.
   add other collectibles from other mods to my ui and quite frankly its a lot work to explain to you. So instead as time permits I'll add overrides
   for eventually ALL collectible mods on steam.
 Theres a few surprises in the mod as well not mentioned here, explore, and enjoy.
+Click [Pictures](Patch-Note-Pictures) to see some of the new additions to the mod.
 
 **HGC server:** _66.23.229.138 Port:2902_
 
 Need help? Join my community [Discord](https://discord.gg/HMzywytMVd)
+
