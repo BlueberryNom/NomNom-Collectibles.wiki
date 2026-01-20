@@ -6,6 +6,7 @@ If you experience any bugs or problems, please join my [Discord](https://discord
 ### Basics
 - [Classnames]([Basics]-Classnames)
 - [Market]([Basics]-Market-Files)
+- [Types]([Basics]-Types-File)
 
 ### Modding
 - [NomNom Gacha Cube]([Modding]-GachaCube-Settings)
