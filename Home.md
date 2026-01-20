@@ -5,4 +5,4 @@ If you experience any bugs or problems, please join my https://discord.gg/HMzywy
 
 ### Files
 - [Classnames](Classnames)
-- [Classnames- Static]
+- [Classnames-Static]
