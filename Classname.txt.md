@@ -1,3 +1,5 @@
+Below are the classnames of each collectible in the mod.    
+
     NomNom_Adv_Cartridge_Crash_Nitro_Kart
     NomNom_Adv_Cartridge_DK_Country2
     NomNom_Adv_Cartridge_FIFI
