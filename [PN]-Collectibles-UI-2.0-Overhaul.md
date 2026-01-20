@@ -1,4 +1,4 @@
-# NomNom Collectibles Update: 2.0 Overhaul
+# Update: 2.0 Overhaul
         
 Hey everyone, I know its been quite sometime since I released an update. So I'm sure a lot of you are going to be very excited with this one.
 I'm introducing several new categories along with a 2.0 version of my collectibles UI and something everyone's been asking me about and that's
