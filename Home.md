@@ -3,6 +3,8 @@
 
 If you experience any bugs or problems, please join my [Discord](https://discord.gg/HMzywytMVd) and report them to me!
 
+Interested in knowing what collectibles are in the mod? Click the - [Gallery]([Basics]-Mod-Photos)
+
 ### Basics
 - [Classnames]([Basics]-Classnames)
 - [Market]([Basics]-Market-Files)
