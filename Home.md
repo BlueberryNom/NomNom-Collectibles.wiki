@@ -20,4 +20,5 @@ Interested in knowing what collectibles are in the mod? Click the - [Gallery]([B
 
 ### Xtras
 - [Additonal Gacha Cubes]([Xtras]-Adding-A-Gacha-Cube)
-- [Adding Other Collectibles]([Xtras]-Adding-Other-Collectibles)
+- [Adding Your Own Collectibles]([Xtras]-Adding-Your-Own-Collectibles)
+- [Collectible Overrides]([Xtras]-Other-Collectible-Mods)
