@@ -45,4 +45,4 @@ _**Loot Parameters**_
 - Any number specified other than -1 will give the exact amount.
 - Items like bandages/ food/ water if specified a value than the amount of uses that were specified are applied.
 
-"```:Classname"```: The in-game class name of the item to spawn.
+"```Classname"```: The in-game class name of the item to spawn.
