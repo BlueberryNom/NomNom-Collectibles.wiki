@@ -3,6 +3,10 @@
 
 If you experience any bugs or problems, please join my https://discord.gg/HMzywytMVd and report them to me!
 
-### Files
+### Basics
 - [Classnames](Classnames)
-- 
+- [Market](Files)
+
+### Mod Configs
+- [NomNom Gacha Cube](Configs)
+- [NomNom UI](Configs)
