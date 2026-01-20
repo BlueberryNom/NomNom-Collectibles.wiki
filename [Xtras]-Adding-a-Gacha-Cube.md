@@ -8,4 +8,4 @@ This page explains how to add your very own "gacha cube." Creating multiple text
 
 And thats it your done. Of course this section implies you know how to create a proper retexture file.
 
-Now for all my fellow lazy bums or people who just dont know how to or just dont want to retexture cubes but still want additional cubes offered outside of the standard ones provided in the mod you can click "Here" and it will take you to my files channel in my discord where you can download NomNom_Gacha_Cube_Extras.pbo that adds 20+ new cubes to the mod.
+Now for all my fellow lazy bums or people who just dont know how to or just dont want to retexture cubes but still want additional cubes offered outside of the standard ones provided in the mod you can click "[Here](https://discord.gg/KF6DhSBxr8)" and it will take you to my files channel in my discord where you can download NomNom_Gacha_Cube_Extras.pbo that adds 20+ new cubes to the mod.
