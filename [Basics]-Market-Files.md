@@ -1,4 +1,4 @@
 ### Market Mods
 - [Expansion Market](Expansion-Market-Configs)
-- [Trader Jones](Configs)
-- [Trader Plus](Configs)
+- [Trader Jones](TraderJones-Configs)
+- [Trader Plus](TraderPlus-Configs)
