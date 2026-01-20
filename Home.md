@@ -10,6 +10,7 @@ If you experience any bugs or problems, please join my [Discord](https://discord
 ### Modding
 - [NomNom Gacha Cube]([Modding]-GachaCube-Settings)
 - [NomNom UI]([Modding]-CollectibleUI-Settings)
+- [NomNom Collectibles Shop]([Modding]-CollectibleShop-Settings)
 
 ### Patch Notes
 - [Update: 2.0]([PN]-Collectibles-UI-2.0-Overhaul)
