@@ -1,0 +1,1 @@
+This page teaches you how to add collectibles from "other" mods to be used in the NomNom Collectibles UI.
