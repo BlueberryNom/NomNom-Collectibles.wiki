@@ -12,7 +12,7 @@ There are 3 configs listed in the folder: CollectiblesUI, Collection, and Reward
   - True: Enabled.
   - False: Disabled.
 
-```"CollectionConfig:"``` Set the collectible collections.
+```"CollectionConfig:"``` Set the collectible collection.
 
 ```"RewardsConfig:"``` Set the rewards for each collectible collection.
 
