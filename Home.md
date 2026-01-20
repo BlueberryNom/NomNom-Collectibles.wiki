@@ -4,8 +4,8 @@
 If you experience any bugs or problems, please join my https://discord.gg/HMzywytMVd and report them to me!
 
 ### Basics
-- [Classnames](Classnames)
-- [Market](Market-Files)
+- [Classnames]([Basic]-Classnames)
+- [Market]([Basic]-Market-Files)
 
 ### Mod Configs
 - [NomNom Gacha Cube](Configs)
