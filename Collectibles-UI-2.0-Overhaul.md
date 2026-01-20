@@ -26,4 +26,4 @@ Theres a few surprises in the mod as well not mentioned here, explore, and enjoy
 
 **HGC server:** _66.23.229.138 Port:2902_
 
-Need help? Join my community discord: https://discord.gg/HMzywytMVd
+Need help? Join my community [Discord](https://discord.gg/HMzywytMVd)
