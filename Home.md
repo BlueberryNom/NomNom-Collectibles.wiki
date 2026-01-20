@@ -17,3 +17,6 @@ Interested in knowing what collectibles are in the mod? Click the - [Gallery]([B
 
 ### Patch Notes
 - [Update: 2.0]([PN]-Collectibles-UI-2.0-Overhaul)
+
+### Xtras
+- [Additonal Gacha Cubes]([Xtras]-GachaCube-Settings)
