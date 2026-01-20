@@ -7,7 +7,7 @@ If you experience any bugs or problems, please join my [Discord](https://discord
 - [Classnames]([Basics]-Classnames)
 - [Market]([Basics]-Market-Files)
 
-### Mod Configs
+### Modding
 - [NomNom Gacha Cube](GachaCube-Settings)
 - [NomNom UI](Configs)
 
