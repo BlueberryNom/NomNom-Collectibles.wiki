@@ -4,4 +4,4 @@
 If you experience any bugs or problems, please join my https://discord.gg/HMzywytMVd and report them to me!
 
 ### Files
-- [Classnames](__Classname__)
+- [Classnames](Classname)
