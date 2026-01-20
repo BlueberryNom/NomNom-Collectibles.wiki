@@ -1,0 +1,1 @@
+What if I want to add other collectible mod items to NomNom Collectibles UI? This is 100% possible and only requires 2 steps and some knowledge on how to make correct overrides.
