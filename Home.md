@@ -5,7 +5,6 @@ If you experience any bugs or problems, please join my [Discord](https://discord
 
 ### Basics
 - [Classnames]([Basics]-Classnames)
-- [Classnames Static]([Basics]-Classnames-Static)
 - [Market]([Basics]-Market-Files)
 
 ### Mod Configs
