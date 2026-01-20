@@ -5,7 +5,7 @@ If you experience any bugs or problems, please join my https://discord.gg/HMzywy
 
 ### Basics
 - [Classnames](Classnames)
-- [Market](Files)
+- [Market](Market)
 
 ### Mod Configs
 - [NomNom Gacha Cube](Configs)
