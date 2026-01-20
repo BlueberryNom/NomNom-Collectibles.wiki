@@ -1,3 +1,7 @@
 ### File Information:
-Below are two sets of classnames. One is for items used through "admin tools" and the second one is used for "static" versions used through Day Z editor.
+Below are two sets of classnames. 
 
+[Classnames]([Basics]-Classnames): objects that are "Public / Usable." Item is fully accessible: spawn naturally in loot tables, appear in trader menus, and can be crafted or                
+interacted with normally. Basically this is what players actually use.
+
+[Static]([Basics]-Market-Files): objects that are "Hidden / Restricted." Item exists in the game files: Does NOT spawn naturally, not visible in loot economy and trader menus. Basically this is what is used in Day Z editor.
