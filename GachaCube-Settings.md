@@ -9,7 +9,7 @@ What is a gacha cube? It's essentially an item that allows a player to open and 
 Before you can configure the files, you need to learn the key terms and parameters of the gacha system. ---->[Parameters](Parameters-Info)
 
 ### <ins>Total Relevant Chance<ins>
-What is Total Relevant Chance? Refers to the probability of a specific item dropping from a loot table. This chance is calculated by dividing an item's specific drop chance (likelihood) by the total drop chance of all possible items in a loot table.
+The formula used to dictate the drop chance of the loot table within the gacha cube. What is Total Relevant Chance? Refers to the probability of a specific item dropping from a loot table. This chance is than calculated by dividing an item's specific drop chance (likelihood) by the total drop chance of all possible items in a loot table.
 
 Example:
 Loot Pool A: 50%
@@ -21,7 +21,7 @@ The cumulative ranges for selection become:
 Loot Pool A: 0-50
 Loot Pool B: 51-125
 Loot Pool C: 126-150 
-This ensures proper randomization regardless of whether "Total Drop Chance" is above or below 100.
+Using Total Relevant Chance ensures proper randomization regardless of whether "Total Drop Chance" is above or below 100%. 
 
 ### <ins>Types Of Configs<ins>
 There are 3 configs listed in the folder: boosterbox, pack, and the gacha cube. All 3 configs are plug and play and are set up to work the instant you install the mod. However, should you want to change properties involving said items below are some links to each section that will give a more in depth explantation.
