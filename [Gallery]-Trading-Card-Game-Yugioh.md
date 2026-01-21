@@ -3,6 +3,6 @@
 <img width="1200" height="500" alt="TCG Yugioh Booster Box" src="https://github.com/user-attachments/assets/9d9a43de-6787-4c9c-a3fb-a6f120764d98" />
 <img width="1200" height="500" alt="TCG Yugioh Booster Pack" src="https://github.com/user-attachments/assets/cf4ef2c6-7c45-4cb8-9402-fddf8b4d1810" />
 <img width="1200" height="500" alt="TCG Yugioh Book" src="https://github.com/user-attachments/assets/fd010544-8fb1-499d-b31a-14bd0bdb3d0e" />
-<img width="1200" height="500" alt="TCG Yugioh Blue Eyes White Dragon" src="https://github.com/user-attachments/assets/b122a70e-dd04-4821-93e8-
-<img width="1200" height="500" alt="TCG Yugioh Dark Magician" src="https://github.com/user-attachments/assets/e7f8f694-48c7-47c9-8516-46f154af0526" />
+<img width="1750" height="953" alt="TCG Yugioh Blue Eyes White Dragon" src="https://github.com/user-attachments/assets/21bc0480-8bf9-4333-9bb0-382befad77fd" />
+<img width="1751" height="952" alt="TCG Yugioh Dark Magician" src="https://github.com/user-attachments/assets/dfc48432-908c-4ae1-9267-f6b360c60947" />
 <img width="574" height="500" alt="TCG Yugioh Exodia" src="https://github.com/user-attachments/assets/4b19de2b-2bf1-491c-8e64-16b7e65fbac4" />
