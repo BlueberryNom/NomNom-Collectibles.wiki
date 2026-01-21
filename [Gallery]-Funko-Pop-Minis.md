@@ -1,4 +1,4 @@
-<img width="1898" height="1053" alt="FPM Display" src="https://github.com/user-attachments/assets/c68cbba5-c0b2-4adf-8d02-c9a409d3cb32" />
+<img width="1500" height="500" alt="FPM Display" src="https://github.com/user-attachments/assets/c68cbba5-c0b2-4adf-8d02-c9a409d3cb32" />
 <img width="965" height="517" alt="FPM Display Empty" src="https://github.com/user-attachments/assets/8209a41a-6537-4161-97c4-415c2401725a" />
 <img width="551" height="328" alt="FPM GUI Slots" src="https://github.com/user-attachments/assets/fa376b2d-01a4-4b08-aaf9-23305e83b841" />
 <img width="553" height="704" alt="FPM Inventory" src="https://github.com/user-attachments/assets/7711b0c5-6a14-4719-83c2-88d93d2ccc68" />
