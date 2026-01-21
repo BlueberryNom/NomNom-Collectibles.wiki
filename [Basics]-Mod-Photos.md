@@ -3,8 +3,7 @@
 
 - [Beanie Babies]([Gallery]-Beanie-Babies)
 - [Boardgames]([Gallery]-Boardgames)
-- [Gameboy Advance Cartridges]([Gallery]-Gameboy-Advance-Cartridges)
-- [Gameboy Cartridges]([Gallery]-Gameboy-Cartridges)
+- [Gameboy Cartridges]([Gallery]-Gameboy-Cartridges/Adv)
 - [Chibi Statues]([Gallery]-Chibi-Statues)
 - [Comic Books]([Gallery]-Comic-Books)
 - [Devices]([Gallery]-Devices)
