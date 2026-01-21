@@ -1,4 +1,6 @@
-### <ins>File Information<ins>
+<img width="1200" height="500" alt="NomNom Collectibles UI" src="https://github.com/user-attachments/assets/45a1a644-1f55-40f9-8f1c-865ac78c15a1" />
+
+# <ins>File Information<ins>
 In the mod folder you should see "NomNom_Collectibles" NomNom UI file. This file contains all the info you would need to config the in-game collectibles UI. 
 
     @NomNom Collectibles\Files\NomNom UI 
