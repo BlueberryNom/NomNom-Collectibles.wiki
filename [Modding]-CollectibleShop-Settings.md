@@ -4,7 +4,7 @@ Click "[Here](https://discord.gg/KF6DhSBxr8)" to visit my files channel where yo
 
 P.s.- youll have to reposition it depending on the map your using.
 <img width="1387" height="791" alt="Collectibles Shop" src="https://github.com/user-attachments/assets/8f54013b-5481-4906-8867-ecb11b0781fe" />
-<img width="450" height="300" alt="Collectibles Shop Side" src="https://github.com/user-attachments/assets/0ca67f2e-3c7d-4182-80d2-b6554c0559bc" />
-<img width="450" height="300" alt="Collectibles Shop Inside 1" src="https://github.com/user-attachments/assets/cfee66ef-8e3a-4715-a815-f90f228885ee" />
-<img width="450" height="300" alt="Collectibles Shop Inside 2" src="https://github.com/user-attachments/assets/aa485da7-a817-4a99-b26f-5716d43cc2ed" />
-<img width="450" height="300" alt="Collectibles Shop Inside 3" src="https://github.com/user-attachments/assets/8192058b-7227-43bf-ac63-ffa1768c07dc" />
+<img width="425" height="300" alt="Collectibles Shop Side" src="https://github.com/user-attachments/assets/0ca67f2e-3c7d-4182-80d2-b6554c0559bc" />
+<img width="425" height="300" alt="Collectibles Shop Inside 1" src="https://github.com/user-attachments/assets/cfee66ef-8e3a-4715-a815-f90f228885ee" />
+<img width="425" height="300" alt="Collectibles Shop Inside 2" src="https://github.com/user-attachments/assets/aa485da7-a817-4a99-b26f-5716d43cc2ed" />
+<img width="425" height="300" alt="Collectibles Shop Inside 3" src="https://github.com/user-attachments/assets/8192058b-7227-43bf-ac63-ffa1768c07dc" />
