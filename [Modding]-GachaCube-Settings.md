@@ -1,6 +1,8 @@
 
 <img width="1000" height="500" alt="NomNomGachaPromoCover - Steam" src="https://github.com/user-attachments/assets/8bf3ae5c-3c1e-4198-a332-3df611f8d2e1" />
+
 ### <ins>File Information<ins>
+
 In the mod folder you should see "NomNom_Collectibles" Gacha Cube file. This file contains all the info you would need to config the gacha cubes. 
 
     @NomNom Collectibles\Files\NomNom Gacha Cube 
