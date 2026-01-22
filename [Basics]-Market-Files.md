@@ -1,6 +1,6 @@
 ### Market Mods
 
-Truthfully speaking, I hate setting up market files. So this section will probably remain empty until someone is kind enough to donate a market file for my mod. If you have experience using any of the below market mods and be willing to share your config, I appreciate it and if not, Im sure at some point I'll create files for these mods lol. :D  
+Truthfully speaking, I hate setting up market files. So big shout out and thank you to the community for providing the below files. Keep in mind, these files are a starting point, you may need to adjust values to match your server economy. Enjoy! :D 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 - Expansion (Market): [Market Folder]([Basics]-Market-Items)
