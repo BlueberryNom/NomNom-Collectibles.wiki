@@ -21,7 +21,7 @@ In this file you need to make sure all collectible items are extending off ```No
     class SH_SpaceMan: NomNom_ItemBase {};
     class SH_robot: NomNom_ItemBase {};
 
-Step 2: You need to make sure you add ```NomNom_Collectibles``` in the ```requiredAddons[]= {};``` section in your config.cpp file. Below is an example
+Step 2: You need to make sure you add ```NomNom_Collectibles``` in the ```requiredAddons[]= {};``` section in your config.cpp root file. Below is an example
 
     class CfgPatches
     {
