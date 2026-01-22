@@ -30,7 +30,7 @@ Step 2: You need to make sure you add ```NomNom_Collectibles``` in the ```requir
     		units[]={};
     		weapons[]={};
     		requiredVersion=0.1;
-    		requiredAddons[]= {};
+    		requiredAddons[]= {NomNom_Collectibles};
     	};
     };
 
