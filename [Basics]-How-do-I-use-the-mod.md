@@ -12,11 +12,15 @@ If done correctly your mod should be installed on your server. Youll know its fu
 
 ***P.S. Do not confuse mod folder (usually has a @ in front of the folder name) with the profiles folder (the profiles folder located in your actual server).***
 
-Below is an example of what it looks like inside the "Mod Folder."
+Below is an example of what it looks like inside the "Mod Folder." Keep in mind the directory n location will be different depending where you have your steam mods installed.
+
+    F:\SteamLibrary\steamapps\common\DayZ\!Workshop\@NomNom Collectibles
 
 <img width="522" height="370" alt="Mod Folder" src="https://github.com/user-attachments/assets/9a5cfd1b-6277-40af-b284-95a7e731a635" />
 
-Below is an example of the "server folder."
+Below is an example of the "server folder." Keep in mind the directory n location will be different depending where you have your steam mods installed.
+
+    C:\Program Files (x86)\CFTools Software GmbH\Architect\Agent\deployments\test\profiles\NomNom_Collectibles
 
 <img width="522" height="370" alt="Profiles Folder" src="https://github.com/user-attachments/assets/27383156-ada1-40f1-a72b-715388a62747" />
 
