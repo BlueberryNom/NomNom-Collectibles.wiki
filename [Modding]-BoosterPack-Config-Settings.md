@@ -5,4 +5,4 @@
 
 This config controls how many cards and what kind of cards come in the trading card booster packs.
 
-```Its is highly advise DO NOT TOUCH this file if you do not have a complete understand of how the gacha cube system works.```
+```Its is highly advise DO NOT TOUCH this file if you do not have a complete understanding of how the gacha cube system works. Like SERIOUSLY messing with this file can and will break how the TCG cards work in game.```
