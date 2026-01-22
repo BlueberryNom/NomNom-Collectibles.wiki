@@ -15,6 +15,7 @@ If done correctly your mod should be installed on your server. Youll know its fu
 Below is an example of what it looks like inside the "Mod Folder."
 <img width="522" height="370" alt="Mod Folder" src="https://github.com/user-attachments/assets/9a5cfd1b-6277-40af-b284-95a7e731a635" />
 
+
 Below is an example of the "server folder."
 <img width="522" height="370" alt="Profiles Folder" src="https://github.com/user-attachments/assets/27383156-ada1-40f1-a72b-715388a62747" />
 
