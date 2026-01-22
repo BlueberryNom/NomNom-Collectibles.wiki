@@ -1,0 +1,16 @@
+# Mod Structure
+
+How do I use the NomNom Collectibles Mod? The mod has been restructured to be plug and play. No setting up required on your end. However, you might not like some aspects of the mod. Before you can even use the mod, you need to understand how the mod folder structure works.
+
+### How to install the mod on server?
+Step 1: Navigate to the steam workshop. And type in NomNom Collectibles
+Step 2: Subscribe to the mod
+
+If done correctly your mod should be installed on your server. Youll know its fully opertional when you go to your profiles folder and locate the NomNom Collectibles folder.
+
+    profiles\NomNom_Collectibles
+
+***P.S. Do not confuse mod folder (usually has a @ in front of the folder name) with the profiles folder (the profiles folder located in your actual server).***
+
+Below is an example of what it looks like inside the "Mod Folder."
+<img width="522" height="370" alt="Mod Folder" src="https://github.com/user-attachments/assets/9a5cfd1b-6277-40af-b284-95a7e731a635" />
