@@ -30,6 +30,6 @@ Using Total Relevant Chance ensures proper randomization regardless of whether "
 ### <ins>Types Of Configs<ins>
 There are 3 configs listed in the folder: boosterbox, pack, and the gacha cube. All 3 configs are plug and play and are set up to work the instant you install the mod. However, should you want to change properties involving said items below are some links to each section that will give a more in depth explantation.
 
-- [BoosterBox_Config]([Modding]-BoosterBox-Config-Settings)
-- [BoosterPack_Config]([Modding]-BoosterPack-Config-Settings)
-- [GachaCube_Config]([Modding]-GachaCube-Config-Settings)
+- [BoosterBox_Config.json]([Modding]-BoosterBox-Config-Settings)
+- [BoosterPack_Config.json]([Modding]-BoosterPack-Config-Settings)
+- [GachaCube_Config.json]([Modding]-GachaCube-Config-Settings)
