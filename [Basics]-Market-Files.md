@@ -6,7 +6,7 @@ Truthfully speaking, I hate setting up market files. So this section will probab
 - Expansion (Market):
 - Expansion (Trader):
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
-- Trader Jones]:
+- Trader Jones]: [NomNom_Collectibles_TraderPlus.json](https://github.com/user-attachments/files/24784244/NomNom_Collectibles_TraderPlus.json)
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - Trader Plus]:
