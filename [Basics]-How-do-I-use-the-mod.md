@@ -4,6 +4,7 @@ How do I use the NomNom Collectibles Mod? The mod has been restructured to be pl
 
 ### How to install the mod on server?
 Step 1: Navigate to the steam workshop. And type in NomNom Collectibles
+
 Step 2: Subscribe to the mod
 
 If done correctly your mod should be installed on your server. Youll know its fully opertional when you go to your profiles folder and locate the NomNom Collectibles folder.
