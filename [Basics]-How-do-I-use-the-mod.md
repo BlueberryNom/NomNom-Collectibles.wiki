@@ -28,6 +28,8 @@ Below is an example of the "server folder." Keep in mind the directory n locatio
 
 <img width="522" height="370" alt="Profiles Folder" src="https://github.com/user-attachments/assets/27383156-ada1-40f1-a72b-715388a62747" />
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Notice the difference between the two. File structure is completely different. One contains just useful information like classnames, default configs, readme.txt etc, while the other contains the actual .json files that control how the mod operates.
 
 Below you will see 3 links that will take you to 3 features offered in my mod. 
