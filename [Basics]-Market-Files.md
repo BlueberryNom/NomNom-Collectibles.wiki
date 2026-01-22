@@ -9,5 +9,5 @@ Truthfully speaking, I hate setting up market files. So this section will probab
 - Trader Jones]: [NomNom_Collectibles_TraderPlus.json](https://github.com/user-attachments/files/24784244/NomNom_Collectibles_TraderPlus.json)
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
-- Trader Plus]:
+- Trader Plus]: [NomNom_Collectibles_TraderJones.txt](https://github.com/user-attachments/files/24784357/NomNom_Collectibles_TraderJones.txt)
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
