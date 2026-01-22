@@ -18,6 +18,8 @@ Below is an example of what it looks like inside the "Mod Folder." Keep in mind 
 
 <img width="522" height="370" alt="Mod Folder" src="https://github.com/user-attachments/assets/9a5cfd1b-6277-40af-b284-95a7e731a635" />
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Below is an example of the "server folder." Keep in mind the directory n location will be different depending where you have your steam mods installed.
 
     C:\Program Files (x86)\CFTools Software GmbH\Architect\Agent\deployments\test\profiles\NomNom_Collectibles
