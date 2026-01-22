@@ -6,7 +6,7 @@ If you experience any bugs or problems, please join my [Discord](https://discord
 Interested in knowing what collectibles are in the mod? Click [Gallery]([Basics]-Mod-Photos)
 
 ### Basics
-- [Mod Structure]([Basics]-How-do-I-use-the-mod?)
+- [Mod Structure]([Basics]-How-do-I-use-the-mod)
 - [Classnames]([Basics]-Classnames)
 - [Market]([Basics]-Market-Files)
 - [Types]([Basics]-Types-File)
